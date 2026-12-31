@@ -36,7 +36,7 @@ Interactive case studies, architecture diagrams, and live previews are available
 | :--- | :--- | :--- | :--- |
 | **ByNote** *(formerly NoteZ)* | Authenticated block editor with AI assistant, semantic workspace search, and voice transcription | Next.js 16 · React 19 · TypeScript · Tailwind CSS 4 · Supabase PostgreSQL · Drizzle ORM · Qdrant Cloud · Gemini API · FastAPI bridge | [Source](https://github.com/ShanMade/NoteZ) |
 | **Ai-NoteZ** | Offline-capable study workspace and PDF reader with cloud sync and optional local semantic indexing | JavaScript · Service Worker · Firebase Hosting / Auth / RTDB · Optional FastAPI + SQLite + USearch | [Live](https://ai-notez.web.app/) · [Source](https://github.com/ShanMade/Ai-NoteZ) |
-| **Notive** | Multi-user conversation recorder producing speaker-labelled transcripts and structured meeting notes, with optional private history and audio replay | Python · Streamlit · Gemini API · Groq Whisper · `ffmpeg` · Supabase Auth / Storage / PostgreSQL · `pytest` | [Source](https://github.com/ShanMade/Notive) |
+| **Notive** | Multi-user conversation recorder producing speaker-labelled transcripts and structured meeting notes, with optional private history and audio replay | Python · Streamlit · Gemini API · Groq Whisper · `ffmpeg` · Supabase Auth / Storage / PostgreSQL · `pytest` | [Live](https://notive.streamlit.app) · [Source](https://github.com/ShanMade/Notive) |
 | **ParcelPilot** | Conversational parcel assistant grounded in data via allow-listed LLM tool calls | Python 3.11+ · Streamlit · `google-genai` · Groq SDK · BYOK secret scrubbing · `pytest` | [Live](https://parcel-pilot.streamlit.app/) · [Source](https://github.com/ShanMade/ParcelPilot) |
 | **PolicyFinder** | Policy search assistant combining Gemini embeddings, exact keyword matching, and cited answers grounded in retrieved text | Python 3.12+ · Streamlit · Gemini API · ChromaDB | [Live](https://policy-finder.streamlit.app/) · [Source](https://github.com/ShanMade/PolicyFinder) |
 | **VoiceNote AI** *(Voice-To-Note)* | Stateless audio normalization, transcription, speaker diarization, and strict JSON note generation | Python · Streamlit · `ffmpeg` (16 kHz) · Gemini multimodal audio · Groq Whisper (`whisper-large-v3`) · `pytest` | [Source](https://github.com/ShanMade/Voice-To-Note) |
@@ -70,7 +70,7 @@ Interactive case studies, architecture diagrams, and live previews are available
 
 | Date | Milestone | Summary |
 | :--- | :--- | :--- |
-| **Dec 31, 2026** | [Notive](https://github.com/ShanMade/Notive) | Extended the VoiceNote pipeline into a multi-user product with optional Supabase accounts, private history, and audio replay |
+| **Dec 31, 2026** | [Notive](https://github.com/ShanMade/Notive) | Extended the VoiceNote pipeline into a multi-user product with optional Supabase accounts, private history, and audio replay; deployed to Streamlit Cloud |
 | **Dec 29, 2026** | [PolicyFinder](https://github.com/ShanMade/PolicyFinder) | Published semantic policy retrieval with Gemini embeddings, ChromaDB, and cited grounded answers |
 | **Dec 29, 2026** | [ParcelPilot](https://github.com/ShanMade/ParcelPilot) | Released allow-listed LLM tool-calling assistant across Gemini and Groq with `pytest` coverage |
 | **Nov 3–5, 2026** | [ByNote / NoteZ](https://github.com/ShanMade/NoteZ) | Expanded the workspace into a Next.js 16 block editor with Supabase PostgreSQL, Qdrant Cloud, and a FastAPI bridge |
